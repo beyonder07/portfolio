@@ -32,7 +32,7 @@ export default function Education() {
       degree: "B.Tech in Computer Science and Engineering (IoT)",
       institution: "SRM Institute of Science and Technology",
       duration: "Sep 2022 – Present",
-      cgpa: "9.31/10",
+      cgpa: "9.41/10",
       description: "Focusing on IoT architectures, cloud integration, data structures, algorithms, DBMS, operating systems, and computer networks.",
     },
   ]

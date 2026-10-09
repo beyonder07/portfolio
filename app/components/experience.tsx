@@ -29,14 +29,9 @@ export default function Experience() {
   const experiences = [
     {
       year: "Jan 2026 – Present",
-      title: "ServiceNow Intern",
+      title: "Intern",
       company: "Deloitte",
-      bullets: [
-        "Designing and optimizing ServiceNow workflows for enterprise-scale automation systems.",
-        "Automating backend operational processes to improve workflow efficiency and reliability.",
-        "Collaborating with cross-functional teams to streamline issue resolution and system operations.",
-        "Handling enterprise-scale process automation and workflow logic implementation."
-      ]
+      bullets: []
     },
     {
       year: "Feb 2025 – May 2025",
@@ -50,7 +45,7 @@ export default function Experience() {
       ]
     },
     {
-      year: "Jan 2025 – Feb 2025",
+      year: "Sep 2024 – Jan 2025",
       title: "Full Stack Development Intern",
       company: "Extended Leafs Inc",
       bullets: [
@@ -94,11 +89,13 @@ export default function Experience() {
                       </div>
                       <div className="text-gray-400 text-sm mt-2 md:mt-0 font-medium">{exp.year}</div>
                     </div>
-                    <ul className="text-gray-300 text-sm space-y-2 list-disc list-inside leading-relaxed">
-                      {exp.bullets.map((bullet, bulletIdx) => (
-                        <li key={bulletIdx} className="pl-1 -indent-5 ml-5">{bullet}</li>
-                      ))}
-                    </ul>
+                    {exp.bullets.length > 0 && (
+                      <ul className="text-gray-300 text-sm space-y-2 list-disc list-inside leading-relaxed">
+                        {exp.bullets.map((bullet, bulletIdx) => (
+                          <li key={bulletIdx} className="pl-1 -indent-5 ml-5">{bullet}</li>
+                        ))}
+                      </ul>
+                    )}
                   </div>
                 </div>
               </div>

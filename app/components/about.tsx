@@ -44,7 +44,7 @@ export default function About() {
               </p>
 
               <p className="about-content text-lg text-gray-300 leading-relaxed">
-                Currently, I’m working as a ServiceNow Intern at Deloitte, where I contribute to enterprise workflow automation and backend operational systems.
+                Currently, I’m working as an Intern at Deloitte, where I contribute to enterprise workflow automation and backend operational systems.
               </p>
             </div>
 
@@ -71,7 +71,7 @@ export default function About() {
             {/* Stats */}
             <div className="about-content grid grid-cols-3 gap-8 mt-10">
               <div className="text-center">
-                <div className="text-3xl font-light text-white mb-2 font-medium">9.31</div>
+                <div className="text-3xl font-light text-white mb-2 font-medium">9.41</div>
                 <div className="text-sm text-gray-400">CGPA</div>
               </div>
               <div className="text-center">
