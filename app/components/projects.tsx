@@ -95,7 +95,7 @@ export default function Projects() {
       technologies: ["MERN Stack", "JWT", "Encryption", "AI/ML"],
       image: "/wizpro.png",
       github: "https://github.com/beyonder07/WizPro",
-      live: "https://wiz-pro-g5pc.vercel.app/",
+      live: "https://wiz-pro-rouge.vercel.app/",
     },
     {
       title: "XenoCRM – Customer Relationship Manager",
